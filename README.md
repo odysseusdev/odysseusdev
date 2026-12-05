@@ -6,7 +6,7 @@
   <img src="assets/banner-dark.svg" alt="odysseusdev" width="100%" />
 </picture>
 
-<br />
+&nbsp;
 
 <a href="https://odysseusdev.io"><img src="assets/button-home.svg" alt="home" height="26" /></a> <a href="#featured-projects"><img src="assets/button-projects.svg" alt="projects" height="26" /></a> <a href="https://ko-fi.com/odysseusdev"><img src="assets/button-ko-fi.svg" alt="ko-fi" height="26" /></a> <a href="https://github.com/sponsors/odysseusdev?frequency=one-time"><img src="assets/button-sponsor.svg" alt="sponsor" height="26" /></a>
 
@@ -23,7 +23,7 @@ lover of all things ancient history, with a soft spot for greek mythology.
 <table>
   <tr>
     <td width="88" valign="top">
-      <a href="https://hephaestus.odysseusdev.io/"><img src="assets/tile-hephaestus.svg" height="72" alt="hephaestus logo" /></a>
+      <a href="https://hephaestus.odysseusdev.io/"><img src="assets/tile-hephaestus.svg" width="72" height="72" alt="hephaestus logo" /></a>
     </td>
     <td width="50%" valign="top">
       <b>hephaestus</b><br />
@@ -31,7 +31,7 @@ lover of all things ancient history, with a soft spot for greek mythology.
       <a href="https://hephaestus.odysseusdev.io/"><img src="assets/button-visit.svg" alt="visit" height="26" /></a> <a href="https://github.com/odysseusdev/hephaestus"><img src="assets/button-source.svg" alt="source" height="26" /></a>
     </td>
     <td width="88" valign="top">
-      <a href="https://rhizai.odysseusdev.io/"><img src="assets/tile-rhizai.svg" height="72" alt="rhizai logo" /></a>
+      <a href="https://rhizai.odysseusdev.io/"><img src="assets/tile-rhizai.svg" width="72" height="72" alt="rhizai logo" /></a>
     </td>
     <td width="50%" valign="top">
       <b>rhizai</b><br />
@@ -41,7 +41,7 @@ lover of all things ancient history, with a soft spot for greek mythology.
   </tr>
   <tr>
     <td width="88" valign="top">
-      <a href="https://github.com/odysseusdev/virgil"><img src="assets/tile-virgil.svg" height="72" alt="virgil logo" /></a>
+      <a href="https://github.com/odysseusdev/virgil"><img src="assets/tile-virgil.svg" width="72" height="72" alt="virgil logo" /></a>
     </td>
     <td width="50%" valign="top">
       <b>virgil</b><br />
@@ -49,7 +49,7 @@ lover of all things ancient history, with a soft spot for greek mythology.
       <a href="https://github.com/odysseusdev/virgil"><img src="assets/button-source.svg" alt="source" height="26" /></a>
     </td>
     <td width="88" valign="top">
-      <a href="https://reelclose.odysseusdev.io/"><img src="assets/tile-reel-close.svg" height="72" alt="reel close logo" /></a>
+      <a href="https://reelclose.odysseusdev.io/"><img src="assets/tile-reel-close.svg" width="72" height="72" alt="reel close logo" /></a>
     </td>
     <td width="50%" valign="top">
       <b>reel close</b><br />
