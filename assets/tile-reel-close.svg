@@ -1,33 +1,4 @@
-<!--
-  The film-frame brand mark (`.hephaestus/decisions/2026-08-06-decision-redesign-brand-mark-asset-pipeline.md`):
-  a 64x64 rounded square with a brass gradient fill and eight dark "sprocket hole" squares down
-  both edges. This is the single upstream source for the mark — every on-screen use (via the
-  `<img src="/logo.svg">` pattern in `app-header.tsx`/`about-dialog.tsx`) and all seven published
-  brand assets derive from this file. Do not add the `-3deg` rotation or the brass
-  `drop-shadow(0 6px 14px oklch(74% 0.088 70 / 0.35))` here — both are CSS on the `<img>` that
-  renders this file (plans 04/05), not part of the artwork itself.
-
-  Colour derivation (`oklch()` -> sRGB hex via the OKLCH -> OKLab -> LMS -> linear sRGB -> gamma
-  converter `src/theme-contrast.test.ts` uses — `qlmanage` and `@resvg/resvg-js-cli` cannot
-  reliably parse `oklch()`, so every colour here is a literal hex, not a CSS colour function):
-    - gradient start `oklch(84% 0.09 76)`  -> rgb(236.581, 194.962, 135.292) -> #edc387
-    - gradient end   `oklch(58% 0.09 55)`  -> rgb(163.380, 107.367,  68.058) -> #a36b44
-    - hole fill      `oklch(13% 0.006 250)` -> rgb(  5.862,   7.464,   9.426) -> #060709
-      (same background hex `index.html`/`public/manifest.json` already carry for the app's
-      background token, `src/index.css`'s `background` custom property)
-
-  Gradient vector derivation (CSS `linear-gradient(145deg, ...)` -> SVG `linearGradient`
-  `x1/y1/x2/y2` in the default `objectBoundingBox` units): CSS gradient angles are measured
-  clockwise from "up" (0deg), not from the SVG/maths convention of anticlockwise-from-"right",
-  and CSS's gradient *line length* is sized so every corner of the box projects inside the line
-  (not just corner-to-corner), so the two conventions are not a simple swap. For a square box:
-    direction (dx, dy) = (sin(145deg), -cos(145deg)) = (0.573576, 0.819152)
-    half-length = (|dx| + |dy|) / 2 = 0.696364   [box is 1x1 in objectBoundingBox units]
-    center = (0.5, 0.5)
-    (x1, y1) = center - half-length * (dx, dy) = (0.1006, -0.0704)
-    (x2, y2) = center + half-length * (dx, dy) = (0.8994,  1.0704)
--->
-<svg width="64" height="64" viewBox="0 0 64 64" role="img" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 88 124" width="88" height="124" xmlns="http://www.w3.org/2000/svg"><rect x="0.5" y="0.5" width="71" height="71" rx="16" fill="#363a4f" stroke="#494d64"/><svg x="13" y="13" width="46" height="46" viewBox="0 0 64 64">
   <defs>
     <linearGradient id="filmFrameGradient" x1="0.1006" y1="-0.0704" x2="0.8994" y2="1.0704">
       <stop offset="0" stop-color="#edc387" />
@@ -43,4 +14,4 @@
   <rect x="47" y="34" width="9" height="9" rx="2" fill="#060709" />
   <rect x="8" y="47" width="9" height="9" rx="2" fill="#060709" />
   <rect x="47" y="47" width="9" height="9" rx="2" fill="#060709" />
-</svg>
+</svg></svg>

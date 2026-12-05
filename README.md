@@ -20,38 +20,30 @@ lover of all things ancient history, with a soft spot for greek mythology.
 
 ## featured projects
 
-<table>
+<table border="1" cellpadding="12">
   <tr>
-    <td width="88" valign="top">
-      <a href="https://hephaestus.odysseusdev.io/"><img src="assets/tile-hephaestus.svg" width="72" height="72" alt="hephaestus logo" /></a>
-    </td>
     <td width="50%" valign="top">
+      <a href="https://hephaestus.odysseusdev.io/"><img src="assets/tile-hephaestus.svg" align="left" width="88" height="124" alt="hephaestus logo" /></a>
       <b>hephaestus</b><br />
       write agents once in markdown. forge for any harness.<br /><br />
       <a href="https://hephaestus.odysseusdev.io/"><img src="assets/button-visit.svg" alt="visit" height="26" /></a> <a href="https://github.com/odysseusdev/hephaestus"><img src="assets/button-source.svg" alt="source" height="26" /></a>
     </td>
-    <td width="88" valign="top">
-      <a href="https://rhizai.odysseusdev.io/"><img src="assets/tile-rhizai.svg" width="72" height="72" alt="rhizai logo" /></a>
-    </td>
     <td width="50%" valign="top">
+      <a href="https://rhizai.odysseusdev.io/"><img src="assets/tile-rhizai.svg" align="left" width="88" height="124" alt="rhizai logo" /></a>
       <b>rhizai</b><br />
       a root-first arabic dictionary for arabic learners.<br /><br />
       <a href="https://rhizai.odysseusdev.io/"><img src="assets/button-visit.svg" alt="visit" height="26" /></a> <a href="https://github.com/odysseusdev/rhizai"><img src="assets/button-source.svg" alt="source" height="26" /></a>
     </td>
   </tr>
   <tr>
-    <td width="88" valign="top">
-      <a href="https://github.com/odysseusdev/virgil"><img src="assets/tile-virgil.svg" width="72" height="72" alt="virgil logo" /></a>
-    </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/odysseusdev/virgil"><img src="assets/tile-virgil.svg" align="left" width="88" height="124" alt="virgil logo" /></a>
       <b>virgil</b><br />
       agents that follow me through any circle of ai hell.<br /><br />
       <a href="https://github.com/odysseusdev/virgil"><img src="assets/button-source.svg" alt="source" height="26" /></a>
     </td>
-    <td width="88" valign="top">
-      <a href="https://reelclose.odysseusdev.io/"><img src="assets/tile-reel-close.svg" width="72" height="72" alt="reel close logo" /></a>
-    </td>
     <td width="50%" valign="top">
+      <a href="https://reelclose.odysseusdev.io/"><img src="assets/tile-reel-close.svg" align="left" width="88" height="124" alt="reel close logo" /></a>
       <b>reel close</b><br />
       five hilariously bad clues. one potentially good movie.<br /><br />
       <a href="https://reelclose.odysseusdev.io/"><img src="assets/button-visit.svg" alt="visit" height="26" /></a>
